@@ -1,0 +1,9 @@
+{
+  "/auth/page": "app/auth/page.js",
+  "/agenda/page": "app/agenda/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/metas/page": "app/metas/page.js",
+  "/tarefas/page": "app/tarefas/page.js",
+  "/financeiro-pj/page": "app/financeiro-pj/page.js",
+  "/financeiro-pf/page": "app/financeiro-pf/page.js"
+}
